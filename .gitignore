@@ -1,0 +1,9 @@
+/build/
+/*.dol
+/*.elf
+/*.elf.map
+/*.map
+/\.DS_Store
+/.idea/
+/third_party/GRRLIB/**/build/
+/third_party/GRRLIB/**/*.a

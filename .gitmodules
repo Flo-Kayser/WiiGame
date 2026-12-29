@@ -1,0 +1,3 @@
+[submodule "third_party/GRRLIB"]
+	path = third_party/GRRLIB
+	url = https://github.com/GRRLIB/GRRLIB.git
